@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Fantasy Book Uploader</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #1f2937;
+      background: #fafafa;
+    }
+    h1 { color: #111827; margin-bottom: 0.25rem; }
+    .updated { color: #6b7280; margin-top: 0; font-size: 0.92rem; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 24px;
+      margin-top: 20px;
+    }
+    h2 { margin-top: 1.5rem; font-size: 1.15rem; color: #111827; }
+    h2:first-child { margin-top: 0; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Effective Date: December 24, 2026 · Application: Fantasy Book Uploader</p>
+
+  <div class="card">
+    <h2>1. Scope &amp; Personal Single-User Use</h2>
+    <p>
+      <strong>Fantasy Book Uploader</strong> is a private, non-commercial personal automation script
+      used solely by its owner (<code>divgarg03@gmail.com</code>) to upload and schedule their own
+      original fantasy book short-form videos to their own YouTube channel. No external or
+      third-party users can sign in to or use this application.
+    </p>
+
+    <h2>2. YouTube API Services &amp; Google Policies</h2>
+    <p>
+      This application uses <strong>YouTube API Services</strong>. By using this application, the
+      user agrees to be bound by the
+      <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>
+      and the
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+    </p>
+
+    <h2>3. Data Accessed &amp; How It Is Used</h2>
+    <ul>
+      <li>
+        <strong>YouTube Data API v3 (<code>youtube.upload</code>, <code>youtube.readonly</code>):</strong>
+        Used solely to verify the owner's YouTube channel identity during setup and to upload/schedule
+        the owner's own video files via <code>videos.insert</code>.
+      </li>
+      <li>
+        <strong>Google Drive API (<code>drive.readonly</code>):</strong>
+        Used solely to list and temporarily download the owner's own MP4 video files from a single
+        designated folder for upload. Temporary video files are deleted immediately after upload.
+      </li>
+      <li>
+        <strong>Google Sheets API (<code>spreadsheets</code>):</strong>
+        Used solely to append a log row (date, filename, title, and YouTube URL) to the owner's
+        private upload tracking spreadsheet.
+      </li>
+    </ul>
+
+    <h2>4. Data Storage, Sharing &amp; Retention</h2>
+    <p>
+      This application does <strong>not</strong> collect, store, sell, or share any third-party user
+      data, viewer data, or YouTube analytics data. It stores only the owner's own uploaded video IDs,
+      titles, and scheduling metadata inside the owner's private repository state file and private
+      Google Sheet to prevent duplicate uploads. No cookies or third-party tracking scripts are used.
+    </p>
+
+    <h2>5. Revoking Access &amp; Data Deletion</h2>
+    <p>
+      The owner may revoke this application's access to Google and YouTube API Services at any time
+      via the
+      <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings page</a>.
+      Local and private repository records may be deleted at any time by the owner.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For privacy questions or data deletion inquiries, contact:
+      <a href="mailto:divgarg03@gmail.com">divgarg03@gmail.com</a>.
+    </p>
+
+    <p><a href="./index.html">&larr; Back to Home</a></p>
+  </div>
+</body>
+</html>
